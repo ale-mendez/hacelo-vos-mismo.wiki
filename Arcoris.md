@@ -21,7 +21,7 @@ El arcoiris aparece debido a un fenómeno de la naturaleza llamado *refracción*
 
 ### Más preguntas...
 
-## El arcoiris en detalle
+## Más detalle
 
 
 ## Referencias:

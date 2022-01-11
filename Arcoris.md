@@ -24,6 +24,5 @@ El arcoiris aparece debido a un fenómeno de la naturaleza llamado *refracción*
 ## El arcoiris en detalle
 
 
-
 ## Referencias:
 - Alberto Rojo, [Física en Cuarentena](https://www.youtube.com/watch?v=O5Ny48Jkvlg)
